@@ -1,3 +1,6 @@
+# HANDOVER-NOTE: Validation script checking encoding, solver policies, numerical results, or reproducibility.
+# Reading entry points: test_spin_to_bitstring, test_hamming_bitstring_to_vec, test_binstr_to_bitstr, test_unary_bitstring_to_vec.
+# I/O and run instructions: the matching file page under QHD_project_website/pages/code/.
 from qhdopt.utils.decoding_utils import spin_to_bitstring, hamming_bitstring_to_vec, \
     binstr_to_bitstr, unary_bitstring_to_vec
 import numpy as np

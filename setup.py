@@ -1,3 +1,5 @@
+# HANDOVER-NOTE: Python package installation configuration: package identity, dependencies, and installation entry points.
+# I/O and run instructions: the matching file page under QHD_project_website/pages/code/.
 from setuptools import find_namespace_packages, setup
 
 with open("README.md", "r") as fh:

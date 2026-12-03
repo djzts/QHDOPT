@@ -1,3 +1,6 @@
+# HANDOVER-NOTE: Validation script checking encoding, solver policies, numerical results, or reproducibility.
+# Reading entry points: convert_key, get_benchmark_h_J, get_Q_b, compare_h_j, isingToqubo.
+# I/O and run instructions: the matching file page under QHD_project_website/pages/code/.
 from typing import Tuple
 
 from qhdopt import QHD
