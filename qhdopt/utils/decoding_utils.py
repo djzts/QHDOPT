@@ -1,4 +1,4 @@
-# HANDOVER-NOTE: Sample decoding: check encoding validity and map bitstrings back to continuous variables.
+# HANDOVER-NOTE: Sample decoding; check encoding validity and map bitstrings back to continuous variables.
 # Reading entry points: spin_to_bitstring, hamming_bitstring_to_vec, binstr_to_bitstr, unary_bitstring_to_vec, onehot_bitstring_to_vec.
 # I/O and run instructions: the matching file page under QHD_project_website/pages/code/.
 import numpy as np
